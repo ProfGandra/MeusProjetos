@@ -141,3 +141,5 @@
 .project-learn-link:hover{color:var(--accent);border-color:#31d8ff70}
 @media(max-width:850px){.project-play-wrap{width:100%}.project-play-button{width:min(420px,100%);min-height:220px}}
 @media(max-width:620px){.project-play-wrap{gap:14px}.project-play-button{width:100%;min-height:190px;padding:28px 18px 24px;border-radius:20px}.project-play-button:before{inset:7px;border-radius:14px}.project-play-logo{font-size:clamp(2rem,11vw,2.8rem)}.project-play-button small{margin:13px 0 20px;font-size:.64rem}.project-play-button b{width:min(220px,100%);justify-content:center;padding:11px 16px}}
+
+.site-menu{overflow-y:auto;overscroll-behavior:contain}.site-menu nav{flex-shrink:0}
