@@ -149,3 +149,6 @@
 
 /* Auditoria 1: não exibe controles de galerias sem conteúdo. */
 .digital-section .controls[hidden]{display:none!important}
+
+/* Auditoria 2 — refinamento editorial, sem modificar a identidade global. */
+.book-main>section[id]{scroll-margin-top:88px}.book-appendices .card{min-height:190px;justify-content:space-between}.book-appendices .card h3{line-height:1.3;margin:0 0 24px}.book-appendices .card-link{align-self:flex-start}.book-appendices .section-head{align-items:start}@media(max-width:620px){.book-appendices .card{min-height:0}.book-appendices .card h3{margin-bottom:18px}}
